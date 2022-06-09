@@ -13,7 +13,7 @@ O ás no blackjack vale 11. O interessante dessa carta é que ela vem com a poss
 
 ## **Drawio:**
 
-![diagrama1 drawio_4](https://user-images.githubusercontent.com/107126469/172735986-1d5f64fd-386d-4c2e-9149-4e6d135bb7dc.png)
+![diagrama1 drawio_4](https://user-images.githubusercontent.com/107126469/172739232-c94aa146-db98-4956-8631-6c3f886638cc.png)
 
 ## **Astah:**
 
